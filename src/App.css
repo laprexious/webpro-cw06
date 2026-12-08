@@ -1,38 +1,49 @@
+:root {
+    --card-bg: #fffcf7;
+    --card-radius: 14px;
+    --space-md: 20px;
+    --title-color: #302820;
+    --sage: #87977A;
+}
+
+.task-card {
+    background: var(--card-bg);
+    border-radius: var(--card-radius);
+    padding: var(--space-md);
+}
+
+.task-card h3 {
+    color: var(--title-color);
+}
+
+body {
+    background: #F8F7F2;
+    color: var(--title-color);
+    font-family: Arial, sans-serif;
+}
+
 .App {
-  text-align: center;
+    text-align: center;
+    padding: var(--space-md);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+    color: var(--sage);
+    font-size: 1.8rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.counter,
+.filtered-list {
+    background: var(--card-bg);
+    border-radius: var(--card-radius);
+    padding: var(--space-md);
+    margin: var(--space-md);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button {
+    background: var(--sage);
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
 }
