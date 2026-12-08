@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/cw06/static/css/main.4f8a48ef.css",
+    "main.js": "/cw06/static/js/main.54742a4b.js",
+    "static/media/glyphicons-halflings-regular.svg": "/cw06/static/media/glyphicons-halflings-regular.060b2710bdbbe3dfe48b.svg",
+    "static/media/glyphicons-halflings-regular.ttf": "/cw06/static/media/glyphicons-halflings-regular.4692b9ec53fd5972caa2.ttf",
+    "static/media/glyphicons-halflings-regular.woff": "/cw06/static/media/glyphicons-halflings-regular.82b1212e45a2bc35dd73.woff",
+    "static/media/glyphicons-halflings-regular.eot": "/cw06/static/media/glyphicons-halflings-regular.5be1347c682810f199c7.eot",
+    "static/media/glyphicons-halflings-regular.woff2": "/cw06/static/media/glyphicons-halflings-regular.be810be3a3e14c682a25.woff2",
+    "index.html": "/cw06/index.html",
+    "main.4f8a48ef.css.map": "/cw06/static/css/main.4f8a48ef.css.map",
+    "main.54742a4b.js.map": "/cw06/static/js/main.54742a4b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4f8a48ef.css",
+    "static/js/main.54742a4b.js"
+  ]
+}
